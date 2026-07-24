@@ -10,7 +10,7 @@ async function test() {
   const token = await signJWT({ userId: user.id, email: user.email });
   console.log('Token generated:', token);
   
-  const res = await fetch('http://localhost:3000/api/auth/me', {
+  const res = await fetch('http://localhost:4020/api/auth/me', {
     headers: {
       'Cookie': `token=${token}`
     }

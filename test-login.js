@@ -1,6 +1,6 @@
 const http = require('http');
 
-const req = http.request('http://localhost:3000/api/auth/login', {
+const req = http.request('http://localhost:4020/api/auth/login', {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json'
@@ -14,7 +14,7 @@ const req = http.request('http://localhost:3000/api/auth/login', {
     console.log('Cookies:', cookies);
     
     if (cookies) {
-      const meReq = http.request('http://localhost:3000/api/auth/me', {
+      const meReq = http.request('http://localhost:4020/api/auth/me', {
         method: 'GET',
         headers: {
           'Cookie': cookies[0].split(';')[0]
